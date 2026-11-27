@@ -11,14 +11,17 @@ license = "MIT"
 [dependencies]
 # for local development, you can use a path dependency
 nu-plugin = { path = "../nushell/crates/nu-plugin" }
-nu-protocol = { path = "../nushell/crates/nu-protocol", features = ["plugin", "sqlite"] }
+nu-protocol = { path = "../nushell/crates/nu-protocol", features = [
+    "plugin",
+    "sqlite",
+] }
 # nu-plugin = "0.107.0"
 # nu-protocol = { version = "0.107.0", features = ["plugin"] }
 
 ptree = "0.5.2"
-anyhow = "1.0.104"
+anyhow = "1.0.105"
 git2 = "0.21.0"
-ignore = "0.4.33"
+ignore = "0.4.35"
 lscolors = "0.21.0"
 nu-ansi-term = "0.50.3"
 devicons = "0.6.13"
